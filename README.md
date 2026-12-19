@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey, I'm Harsh 👋
 
-<!--
-**Lazy-Pir8/Lazy-Pir8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm doing a dual degree at BITS Pilani: B.E. in Electrical & Electronics Engineering and M.Sc. in Physics.
+I mostly build backend stuff, plus whatever cool idea pops into my head.
 
-Here are some ideas to get you started:
+- 🔧 Mostly Python and Go. Also JavaScript, C and HTML/CSS
+- 🧪 Into backend, AI/ML and physics
+- 🤖 Right now: figuring out how well bots can be spotted on Reddit
+- 💼 Looking for **remote, part-time** internships or work
+- 📫 harshsahuxlr9@gmail.com · [LinkedIn](https://www.linkedin.com/in/harsh-sahu-1a0b41386) · [Portfolio](https://lazy-pir8.github.io)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stuff I've built
+- **[Bot-Identifier](https://github.com/Lazy-Pir8/Bot-Identifier)**: gives any Reddit user a 0-100 bot score from how they behave. There's a browser extension too. *(Python)*
+- **[agef](https://github.com/Lazy-Pir8/agef)**: encrypts or decrypts a whole folder in one go using age. *(Go)*
+- **[Carpooling System](https://github.com/Lazy-Pir8/Node-Based-Carpooling-System)**: carpooling web app that works out fares and detours on a map of nodes. Used to run on AWS. *(Django, Postgres, Docker)*
+- **[CLAMS](https://github.com/Lazy-Pir8/CLAMS)**: backend for student leave and attendance. *(Go, Gin, JWT, Postgres)*
+- **[Pixel-Sandbox](https://github.com/Lazy-Pir8/Pixel-Sandbox)**: started as an r/place clone, now a playground for Game of Life, Mandelbrot and other crazy algorithms. *(JavaScript)*
+- **[Football-MatchSim](https://github.com/Lazy-Pir8/Football-MatchSIm)**: tried predicting football matches with ML. Turns out football is really random. *(Python, pandas)*
+
+## Tools
+Python · Go · JavaScript · C · Django · Gin · PostgreSQL · Docker · Git · Linux · pandas · scikit-learn
