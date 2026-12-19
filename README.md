@@ -18,4 +18,8 @@ I mostly build backend stuff, plus whatever cool idea pops into my head.
 - **[Football-MatchSim](https://github.com/Lazy-Pir8/Football-MatchSIm)**: tried predicting football matches with ML. Turns out football is really random. *(Python, pandas)*
 
 ## Tools
-Python · Go · JavaScript · C · Django · Gin · PostgreSQL · Docker · Git · Linux · pandas · scikit-learn
+- **Languages:** Python · Go · JavaScript · TypeScript · C
+- **Backend & web:** Django · Gin · Node.js · Next.js · PostgreSQL · Firebase · REST APIs
+- **DevOps:** Docker · Nginx · AWS EC2 · GitHub Actions · Git · Linux (Fedora + Hyprland)
+- **ML & data:** pandas · scikit-learn · CatBoost · Jupyter
+- **AI coding:** Claude Code · Antigravity · VS Code, plus Claude and Gemini models
